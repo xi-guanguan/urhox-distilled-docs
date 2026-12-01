@@ -15,10 +15,10 @@ TapTap Maker / UrhoX 引擎社区知识蒸馏库。
 | `05-ui-and-interaction/` | Yoga Flexbox 布局、NanoVG 渲染、响应式适配、平台检测、安全区、UI 组件开发、Maker生图加载页 | 25 |
 | `06-gameplay-systems/` | 广告变现设计、SDK 防护、异常恢复、统计口径与监控系统 | 6 |
 | `07-game-design/` | GDD 工作流、难度与心流、经济系统、关卡设计、数值设计、增量游戏、品质评估与创意方法 | 14 |
-| `08-ai-workflow/` | Skill 体系、记忆系统、Prompt 工程、成本优化、语音设计、LLM 接入、Maker物料生成 | 39 |
+| `08-ai-workflow/` | Skill 体系、记忆系统、Prompt 工程、成本优化、语音设计、LLM 接入、Maker物料生成 | 40 |
 | `09-engineering/` | 性能优化、Bug 排查、热更新、事件陷阱、长线模拟、验收集成、H5交付 | 17 |
 
-**总计 190 篇**（不含本 README；ZIP 包及旁注登记不计入主体篇数）。
+**总计 191 篇**（不含本 README；ZIP 包及旁注登记不计入主体篇数）。
 
 ## 实战方法论
 
@@ -30,6 +30,8 @@ TapTap Maker / UrhoX 引擎社区知识蒸馏库。
   - [素材增强 Skill](08-ai-workflow/taptap-material-enhancement/SKILL.md) · [公开素材参考](08-ai-workflow/taptap-material-enhancement/references/visual-cases.md)：参考职责、复用与重构、成品对照和跨题材迁移。
 
 - [节拍前夜：移动平台检测与响应式适配方法论](05-ui-and-interaction/节拍前夜-移动平台检测与响应式适配方法论.md) — 平台身份、布局模式、输入能力分离，含缓存生命周期与实机验证矩阵（L2）
+
+- [TapTap 开发者中心运营 Skill](08-ai-workflow/taptap-developer-center-ops/SKILL.md) — 跨厂商核对应用与版本，办理资质备案、提审与定时发布、新版本预约、公告及平台开发者活动。起步见[新设备与入口](08-ai-workflow/taptap-developer-center-ops/references/setup.md)。
 
 ## 游戏开发实战 Skill
 

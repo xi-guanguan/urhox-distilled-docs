@@ -1,0 +1,4 @@
+interface:
+  display_name: "TapTap 开发者中心运营"
+  short_description: "跨游戏办理上架审核、小游戏备案、版本预约与平台开发者活动"
+  default_prompt: "使用 $taptap-developer-center-ops 核对指定游戏的后台状态，并按本次授权办理。"
