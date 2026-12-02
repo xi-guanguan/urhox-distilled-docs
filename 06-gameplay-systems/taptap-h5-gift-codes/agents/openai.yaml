@@ -1,0 +1,4 @@
+interface:
+  display_name: "TapTap H5 兑换码"
+  short_description: "区分补库存、新礼包接入与发奖落盘"
+  default_prompt: "使用 $taptap-h5-gift-codes 判断这批兑换码是补库存还是需要修改并发布玩家包。"
