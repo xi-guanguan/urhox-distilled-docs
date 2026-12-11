@@ -10,17 +10,21 @@ TapTap Maker / UrhoX 引擎社区知识蒸馏库。
 |------|------|------|
 | `01-multiplayer/` | 服务器架构、联机通信、房间匹配、数据同步 | 18 |
 | `02-cloud-and-storage/` | 云存档 (clientCloud/serverCloud)、排行榜、防篡改、数据迁移、冲突分级、未知写恢复 | 15 |
-| `03-2d-graphics/` | 精灵动画、骨骼动画 (Spine/DragonBones)、瓦片地图、2D 光照、序列帧管线、sprite-gen MCP 四层分工 | 40 |
+| `03-2d-graphics/` | 精灵动画、骨骼动画 (Spine/DragonBones)、瓦片地图、2D 光照、序列帧管线、sprite-gen MCP 四层分工、PixelFX 像素特效与音效 | 41 |
 | `04-3d-graphics/` | CustomGeometry、模型导入 (GLB/FBX)、PBR 材质、场景优化 | 13 |
-| `05-ui-and-interaction/` | Yoga Flexbox 布局、NanoVG 渲染、响应式适配、平台检测、安全区、UI 组件开发、Maker生图加载页、Godot 富文本内联图标 | 26 |
+| `05-ui-and-interaction/` | Yoga Flexbox 布局、NanoVG 渲染、响应式适配、平台检测、安全区、UI 组件开发、Maker生图加载页、Godot 富文本内联图标、Sakuga 动漫作画控件 | 27 |
 | `06-gameplay-systems/` | 广告变现设计、SDK 防护、异常恢复、统计口径、监控系统与兑换码 | 7 |
 | `07-game-design/` | GDD 工作流、难度与心流、经济系统、关卡设计、数值设计、增量游戏、品质评估与创意方法 | 14 |
 | `08-ai-workflow/` | Skill 体系、记忆系统、Prompt 工程、成本优化、语音设计、LLM 接入、Maker物料生成 | 40 |
 | `09-engineering/` | 性能优化、Bug 排查、热更新、事件陷阱、长线模拟、验收集成、H5交付 | 17 |
 
-**总计 193 篇**（不含本 README；ZIP 包及旁注登记不计入主体篇数）。
+**总计 195 篇**（不含本 README；ZIP 包及旁注登记不计入主体篇数）。
 
 ## 实战方法论
+
+- [xi-guanguan：Sakuga VFX 动漫作画级 UI 控件与深度魔改 Skill](05-ui-and-interaction/xi-guanguan-Sakuga动漫作画UI控件与深度魔改Skill.md) — 11 个零依赖单文件漫画控件、作画 9 条铁律、三层魔改范式（CSS 变量 / `SakugaFX.P` 画布配色 / `persist()` 注入五条悟·虚式茈大招）与离线预览防坑（L1）
+
+- [xi-guanguan：PixelFX 244 程序化像素特效与 8-bit 卡点音效 Skill](03-2d-graphics/xi-guanguan-PixelFX244程序化像素特效与8bit卡点音效Skill.md) — 244 纯代码像素特效渲染与图集导出、179 专属音轨与 65 原设静音边界、`t=0` 演武前摇同步卡点与 2.4kHz 无压限去电流总线（L1）
 
 - [未标注：Godot 富文本内联图标与词缀标识规范](05-ui-and-interaction/未标注-Godot富文本内联图标与词缀标识规范.md) — 语义图标、27 种配色、纯文本配置、长词匹配、BBCode 转义、面板自适应；附效果图（L2）
 
